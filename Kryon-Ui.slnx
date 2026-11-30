@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Kryon-Ui/Kryon-Ui.vcxproj" Id="7c033347-a3a1-4e99-9ab0-05b34fccfa44" />
+</Solution>
